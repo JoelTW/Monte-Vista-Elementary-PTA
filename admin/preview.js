@@ -40,16 +40,7 @@ CMS.registerPreviewTemplate('home', ({ entry, getAsset }) => {
       h('section', { className: 'section' }, h('div', { className: 'wrap diff' },
         h('div', {}, h('h2', {}, diff.heading), h('p', {}, diff.text)),
         h('div', { className: 'diff-items' }, (diff.items || []).map((f, i) =>
-          h('div', { key: i }, h('span', { className: 'ic' }, f.icon), f.title, h('small', {}, f.text)))))),
-      h('section', { className: 'section' }, h('div', { className: 'wrap' },
-        h('div', { className: 'head-row' }, h('h2', {}, d.moments_heading), h('a', {}, 'View photo gallery →')),
-        h('div', { className: 'moments' }, (d.moments || []).map((m, i) =>
-          h('div', { key: i, className: m.tint, style: bg(m.image) }, m.image ? '' : m.emoji))))),
-      h('section', { className: 'section sky' }, h('div', { className: 'wrap' },
-        h('h2', {}, d.sponsors_heading),
-        h('div', { className: 'sponsors' }, (d.sponsors || []).map((s, i) =>
-          s.logo ? h('a', { key: i, className: 'ph' }, h('img', { src: pic(s.logo), alt: s.name, style: { maxHeight: '60px' } }))
-                 : h('div', { key: i, className: 'ph' }, s.name))))));
+          h('div', { key: i }, h('span', { className: 'ic' }, f.icon), f.title, h('small', {}, f.text)))))));
   } catch (e) {
     return h('p', {}, 'Preview problem: ' + e.message);
   }

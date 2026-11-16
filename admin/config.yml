@@ -66,14 +66,6 @@ collections:
         - {name: text, label: Caption, widget: string, required: false}
         required: false
       required: false
-    - name: sponsors
-      label: Sponsors
-      widget: list
-      fields:
-      - {name: name, label: Business name, widget: string, required: false}
-      - {name: url, label: Website, widget: string, required: false}
-      - {name: logo, label: Logo, widget: image, required: false}
-      required: false
   - name: about
     label: About page
     file: _data/about.yml

@@ -61,14 +61,6 @@ content:
               - {name: icon, label: Emoji, type: string}
               - {name: title, label: Title, type: string}
               - {name: text, label: Caption, type: string}
-      - name: sponsors
-        label: Sponsors
-        type: object
-        list: true
-        fields:
-          - {name: name, label: Business name, type: string}
-          - {name: url, label: Website, type: string}
-          - {name: logo, label: Logo, type: image}
 
   - name: event_categories
     label: Event categories (the tag and picture on each event pop-up)

@@ -19,7 +19,7 @@ You will see a menu on the left. Each item opens a form with the text for one pa
 
 | Entry | The page it changes |
 |---|---|
-| Home page | The top banner, the President's message, the four action cards, the sponsors |
+| Home page | The top banner, the President's message, the four action cards |
 | About page, Events page, Get Involved page, Give page, Yearbook page, Contact page | The words, buttons and pictures on that page |
 | Get to know your PTA | The board and chairs: names, roles, photos and short descriptions |
 
@@ -43,8 +43,8 @@ Each page (except Home) is a stack of **sections**, from top to bottom. A sectio
 
 **Tip:** change one thing at a time so it is easy to check.
 
-## Lists (people, cards, sponsors)
-Some sections are lists, such as the board members or the sponsors. You can add a new item, change one, or remove one with the buttons beside the list. To change the order, drag an item to a new place.
+## Lists (people, cards, highlights)
+Some sections are lists, such as the board members or the action cards. You can add a new item, change one, or remove one with the buttons beside the list. To change the order, drag an item to a new place.
 
 ## Pictures
 - Use the picture box on the form to upload a new picture or pick one that is already there.

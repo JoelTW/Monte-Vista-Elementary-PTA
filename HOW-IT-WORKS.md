@@ -12,7 +12,7 @@ A small static website built with Jekyll. There is no database and no server: ev
 | To change... | Edit this file | In the CMS |
 |---|---|---|
 | Events | the PTA's Google Calendar (see `docs/events-and-calendar.md`) | (not in the editor; the calendar is the source) |
-| Home page words, action cards, sponsors, President's message | `_data/home.yml` | Home page text |
+| Home page words, action cards, President's message | `_data/home.yml` | Home page text |
 | Words, buttons and pictures on About, Events, Get Involved, Give, Yearbook, Contact (each page is a list of sections) | `_data/about.yml`, `events.yml`, `get_involved.yml`, `give.yml`, `yearbook.yml`, `contact.yml` | Pages |
 | The yearbook email | `_data/site.yml` (yearbook_email) | System settings > Site settings |
 | "Get to know your PTA" (board and chairs: names, photos, roles) | `_data/team.yml` | Get to know your PTA |
