@@ -2,10 +2,6 @@
   url: /
 - label: About
   url: /about/
-  children:
-    - {label: Our PTA, url: /about/}
-    - {label: PTA Board, url: /board/}
-    - {label: President's Message, url: "/#about"}
 - label: Events
   url: /events/
 - label: Get Involved

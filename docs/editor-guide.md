@@ -21,7 +21,7 @@ You will see a menu on the left. Each item opens a form with the text for one pa
 |---|---|
 | Home page | The top banner, the President's message, the four action cards |
 | About page, Events page, Get Involved page, Give page, Yearbook page, Contact page | The words, buttons and pictures on that page |
-| PTA Board page | The board members: names, roles, photos and short descriptions. A person without a name is not shown, and one without a photo gets an emoji circle. |
+| PTA board | The board members shown on the About page: names, roles, photos and short descriptions. A person without a name is not shown, and one without a photo gets an emoji circle. |
 
 **System settings** holds things that apply to the whole site: the PTA email and address, the Join / Donate / Spirit Wear and social links (**Site settings**), and the tags and pictures on events (**Event categories**). Most editors will never need these.
 

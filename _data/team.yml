@@ -1,9 +1,9 @@
-# The PTA Board page. A person without a name is not shown.
+# The PTA Board section of the About page. A person without a name is not shown.
 # Set open: true to show a role as an open position with a "could this be you?" button.
 # Photos: put a square-ish photo in assets/images/team/ and set photo: /assets/images/team/name.jpg (only with the person's OK).
 intro: "Meet the volunteers who keep Monte Vista's PTA running."
 groups:
-  - heading: Board members
+  - heading: ""
     members:
       - role: President
         name: Jennifer Neville
