@@ -21,7 +21,7 @@ sections:
     blocks:
     - type: heading
       level: 3
-      text: Scan to donate
+      text: Scan to donate from your phone
     - type: image
       style: plain
       image: /assets/qr/donate.png

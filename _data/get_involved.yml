@@ -29,7 +29,7 @@ sections:
         anchor: ''
         blocks:
           - type: heading
-            text: Scan to join
+            text: Scan to join from your phone
             level: 3
           - type: image
             style: plain
