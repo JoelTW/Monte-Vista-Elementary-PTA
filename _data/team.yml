@@ -47,9 +47,9 @@ groups:
         blurb: ""
         ask_me_about: ""
         email: ""
-      - role: Board member
+      - role: Financial Reviewer
         name: Azucena Sanchez
-        icon: "🤝"
+        icon: "🔎"
         photo: ""
         blurb: ""
         ask_me_about: ""
