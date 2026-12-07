@@ -453,7 +453,7 @@ collections:
       fields:
       - {name: join, label: Join link, widget: string, required: false}
       - {name: donate, label: Donate link, widget: string, required: false}
-      - {name: spirit, label: Spirit Wear link, widget: string, required: false}
+      - {name: spirit, label: Spirit Wear link (leave empty to hide Spirit Wear everywhere), widget: string, required: false}
       - {name: school, label: School website, widget: string, required: false}
       - {name: facebook, label: Facebook, widget: string, required: false}
       - {name: instagram, label: Instagram, widget: string, required: false}
