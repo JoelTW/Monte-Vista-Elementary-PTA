@@ -40,8 +40,7 @@ sections:
       level: 2
       text: National PTA Reflections Art Competition
     - type: paragraph
-      text: 'Students create original art, photography, music, writing and film around a yearly theme. (Placeholder: add the theme, grade categories, submission deadline
-        and rules here as real text.)'
+      text: 'Students create original art, photography, music, writing and film around a yearly theme.'
     - type: buttons
       layout: row
       items:

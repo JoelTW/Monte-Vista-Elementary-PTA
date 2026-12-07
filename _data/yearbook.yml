@@ -11,7 +11,7 @@ sections:
             text: Capture the Memories!
             level: 2
           - type: paragraph
-            text: We are collecting photos from school events throughout the year to help create a fun and memorable Monte Vits yearbook, and we need your help! If you snapped pictures at events like Fall Festival, Talent Show, or Camp Out, or at any other school function, please send them our way and be part of preserving this year's special moments.
+            text: We are collecting photos from school events throughout the year to help create a fun and memorable Monte Vista yearbook, and we need your help! If you snapped pictures at events like Fall Festival, Talent Show, or Camp Out, or at any other school function, please send them our way and be part of preserving this year's special moments.
             space_above: false
           - type: heading
             text: Photos we would love
@@ -49,13 +49,6 @@ sections:
                 style: soft
                 new_tab: false
                 download: ''
-      - kind: bare
-        anchor: ''
-        blocks:
-          - type: placeholder
-            text: 'Photo: a yearbook page (placeholder)'
-            label: Placeholder for a photo of a yearbook page
-            min_height: 260
   - tint: sky
     anchor: send
     extra_class: ''
@@ -117,9 +110,8 @@ sections:
             items:
               - icon: 📸
                 title: Photo collectors
-                text: Gather pictures from school events and from families
+                text: Gather pictures from school events and from families and keep them organized.
                 color: sky
-                and keep them organized.: null
               - icon: 🎨
                 title: Page designers
                 text: Lay out pages and make them look great. No design experience needed.

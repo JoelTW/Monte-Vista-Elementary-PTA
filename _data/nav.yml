@@ -4,7 +4,7 @@
   url: /about/
   children:
     - {label: Our PTA, url: /about/}
-    - {label: Get to know your PTA, url: "/about/#team"}
+    - {label: PTA Board, url: /board/}
     - {label: President's Message, url: "/#about"}
 - label: Events
   url: /events/
@@ -16,9 +16,10 @@
     - {label: Yearbook, url: /yearbook/}
     - {label: Donate, url: /give/}
     - {label: Spirit Wear, url: "/give/#spirit"}
-    - {label: Sponsor Us, url: "/give/#sponsor"}
-- label: News & Photos
-  url: "/contact/#news"
+    # Hidden until there are details: - {label: Sponsor Us, url: "/give/#sponsor"}
+# Hidden until there are details:
+# - label: News & Photos
+#   url: "/contact/#news"
 - label: Contact
   url: /contact/
 - label: Translate

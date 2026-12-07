@@ -104,7 +104,8 @@ const sectionsPreview = ({ entry, getAsset }) => {
   try {
     const data = entry.get('data').toJS();
     return h('div', {}, (data.sections || []).map((s) =>
-      h('section', { className: 'section' + (s.tint ? ' ' + s.tint : '') },
+      h('section', { className: 'section' + (s.tint ? ' ' + s.tint : ''), style: s.hidden ? { opacity: 0.4 } : {} },
+        s.hidden ? h('div', { className: 'wrap' }, NOTE('[Hidden: this section is not on the website]')) : null,
         h('div', { className: 'wrap' + ((s.columns || []).length === 2 ? ' two' : '') },
           (s.columns || []).map((c) => renderColumn(c, getAsset))))));
   } catch (e) {
@@ -128,13 +129,13 @@ CMS.registerPreviewTemplate('team', ({ entry, getAsset }) => {
       (d.groups || []).map((g, gi) =>
         h('div', { key: gi },
           h('h3', { className: 'month' }, g.heading),
-          h('div', { className: 'team-grid' }, (g.members || []).map((m, i) =>
+          h('div', { className: 'team-grid' }, (g.members || []).filter((m) => m.name || m.open).map((m, i) =>
             h('article', { key: i, className: 'person' + (m.open ? ' open' : '') },
               h('div', { className: 'avatar sm', style: m.photo ? { background: `url('${pic(m.photo)}') center 35%/cover` } : {} }, m.photo ? '' : (m.icon || '🙂')),
               h('p', { className: 'role' }, m.role),
               m.open ? h('h3', {}, 'Open position')
-                : m.name ? h('h3', {}, m.name) : h('h3', { className: 'muted' }, 'Name coming soon'),
-              h('p', {}, m.blurb),
+                : h('h3', {}, m.name),
+              m.blurb ? h('p', {}, m.blurb) : null,
               m.ask_me_about ? h('p', { className: 'ask' }, h('b', {}, 'Ask me about: '), m.ask_me_about) : null,
               m.open ? h('p', {}, h('a', { className: 'btn btn-blue btn-sm' }, 'Could this be you?'))
                 : m.email ? h('p', {}, h('a', {}, m.email)) : null)))))));

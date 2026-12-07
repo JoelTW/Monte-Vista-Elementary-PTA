@@ -48,13 +48,6 @@ sections:
                 style: soft
                 new_tab: false
                 download: ''
-      - kind: bare
-        anchor: ''
-        blocks:
-          - type: placeholder
-            text: 'Photo: PTA families and staff (placeholder)'
-            label: Placeholder for a photo of PTA families and staff
-            min_height: 260
   - tint: sky
     anchor: team
     extra_class: ''
@@ -66,8 +59,21 @@ sections:
           - type: heading
             text: Get to know your PTA
             level: 2
-          - type: team
-            note: ''
+          - type: paragraph
+            text: Meet the volunteers on this year's PTA board.
+            space_above: false
+          - type: buttons
+            layout: row
+            items:
+              - label: Meet the PTA board
+                kind: link
+                url: /board/
+                to: ''
+                subject: ''
+                body: ''
+                style: blue
+                new_tab: false
+                download: ''
   - tint: ''
     anchor: ''
     extra_class: ''

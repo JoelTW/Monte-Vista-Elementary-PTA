@@ -45,7 +45,7 @@ collections:
 |---|---|---|
 | Pages | Home page | `_data/home.yml` |
 | Pages | About, Events, Get Involved, Give, Yearbook, Contact | `_data/about.yml`, `events.yml`, `get_involved.yml`, `give.yml`, `yearbook.yml`, `contact.yml` |
-| Pages | Get to know your PTA | `_data/team.yml` |
+| Pages | PTA Board page | `_data/team.yml` |
 | System settings | Site settings | `_data/site.yml` |
 | System settings | Event categories | `_data/event_categories.yml` |
 
