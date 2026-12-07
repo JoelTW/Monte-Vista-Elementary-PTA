@@ -130,7 +130,8 @@ textarea{min-height:120px}
 @media(min-width:900px){.diff{grid-template-columns:1fr 1.5fr}.diff-items>div+div{border-left:1px solid #b9cdea}}
 /* keep header on one row at desktop widths */
 @media(min-width:1060px){.site-header .wrap{max-width:1280px;flex-wrap:nowrap}
-.nav>ul>li>a,.nav .dd-btn{padding:.5rem .42rem;font-size:.9rem;white-space:nowrap}
+.nav>ul>li>a,.nav .dd-btn{padding:.5rem .75rem;font-size:.9rem;white-space:nowrap}
+.nav .dd-btn span[aria-hidden]{margin-right:.3rem}
 .brand{font-size:1.15rem;white-space:nowrap}.brand img{width:44px;height:44px}.btn-sm{white-space:nowrap}}
 .hcard .thumb{width:68px;font-size:2.2rem}
 .hbody{gap:8px;padding:12px 2px 12px 12px}
