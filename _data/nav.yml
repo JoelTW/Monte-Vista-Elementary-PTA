@@ -20,6 +20,7 @@
   url: /contact/
 - label: Translate
   languages:
+    - {code: en, label: English}
     - {code: es, label: Español}
     - {code: tl, label: Tagalog}
     - {code: ar, label: العربية}
