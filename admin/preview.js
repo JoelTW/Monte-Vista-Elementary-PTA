@@ -128,7 +128,7 @@ CMS.registerPreviewTemplate('team', ({ entry, getAsset }) => {
       h('p', {}, d.intro),
       (d.groups || []).map((g, gi) =>
         h('div', { key: gi },
-          h('h3', { className: 'month' }, g.heading),
+          g.heading ? h('h3', { className: 'month' }, g.heading) : null,
           h('div', { className: 'team-grid' }, (g.members || []).filter((m) => m.name || m.open).map((m, i) =>
             h('article', { key: i, className: 'person' + (m.open ? ' open' : '') },
               h('div', { className: 'avatar sm', style: m.photo ? { background: `url('${pic(m.photo)}') center 35%/cover` } : {} }, m.photo ? '' : (m.icon || '🙂')),

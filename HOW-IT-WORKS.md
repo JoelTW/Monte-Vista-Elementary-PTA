@@ -15,7 +15,7 @@ A small static website built with Jekyll. There is no database and no server: ev
 | Home page words, action cards, President's message | `_data/home.yml` | Home page text |
 | Words, buttons and pictures on About, Events, Get Involved, Give, Yearbook, Contact (each page is a list of sections) | `_data/about.yml`, `events.yml`, `get_involved.yml`, `give.yml`, `yearbook.yml`, `contact.yml` | Pages |
 | The yearbook email | `_data/site.yml` (yearbook_email) | System settings > Site settings |
-| PTA Board page (names, photos, roles) | `_data/team.yml` | PTA Board page |
+| PTA board on the About page (names, photos, roles) | `_data/team.yml` | PTA board |
 | Email, address, Join / Donate / Spirit Wear / social links | `_data/site.yml` | Site settings |
 | Menu items | `_data/nav.yml` | (file only) |
 | Colours, fonts, spacing | `assets/css/styles.css` | (file only) |
