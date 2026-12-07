@@ -1,4 +1,4 @@
-{% assign s = site.data.site %}
+{% assign s = site.data.site %}{% assign has_spirit = s.links.spirit | default: "" %}
 <a class="skip" href="#main">Skip to main content</a>
 {% if s.draft_banner and s.draft_banner != "" %}<div class="draft-banner">{{ s.draft_banner }}</div>{% endif %}
 <header class="site-header"><div class="wrap">
@@ -8,7 +8,7 @@
   {% if item.languages %}
   <li class="has-dd"><button class="dd-btn" aria-expanded="false"><span aria-hidden="true">&#127760; </span>{{ item.label | escape }}</button><div class="dd">{% for l in item.languages %}<a lang="{{ l.code }}" hreflang="{{ l.code }}" href="https://translate.google.com/translate?sl=en&amp;tl={{ l.code }}&amp;u={{ page.url | absolute_url | cgi_escape }}">{{ l.label | escape }}</a>{% endfor %}</div></li>
   {% elsif item.children %}
-  <li class="has-dd"><button class="dd-btn" aria-expanded="false">{{ item.label | escape }}</button><div class="dd">{% for c in item.children %}<a href="{{ c.url | relative_url }}">{{ c.label | escape }}</a>{% endfor %}</div></li>
+  <li class="has-dd"><button class="dd-btn" aria-expanded="false">{{ item.label | escape }}</button><div class="dd">{% for c in item.children %}{% if has_spirit == "" and c.url contains "#spirit" %}{% continue %}{% endif %}<a href="{{ c.url | relative_url }}">{{ c.label | escape }}</a>{% endfor %}</div></li>
   {% else %}
   {% assign item_path = item.url | split: "#" | first %}
   <li><a href="{{ item.url | relative_url }}"{% if page.url == item_path %} aria-current="page"{% endif %}>{{ item.label | escape }}</a></li>

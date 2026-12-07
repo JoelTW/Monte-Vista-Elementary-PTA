@@ -25,6 +25,8 @@ You will see a menu on the left. Each item opens a form with the text for one pa
 
 **System settings** holds things that apply to the whole site: the PTA email and address, the Join / Donate / Spirit Wear and social links (**Site settings**), and the tags and pictures on events (**Event categories**). Most editors will never need these.
 
+**Spirit Wear** is hidden while its link in Site settings is empty. Paste the store's address there and the menu item, home card, buttons and the section on the Give page all come back.
+
 ## How a page is built: sections
 Each page (except Home) is a stack of **sections**, from top to bottom. A section has one or two **columns** side by side, and each column holds **content blocks**: a heading, a paragraph, some buttons, a picture, a list, a form, and so on.
 

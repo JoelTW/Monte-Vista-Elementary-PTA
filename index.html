@@ -6,7 +6,7 @@ title: Home
 <div class="wrap">{% include president-card.html %}</div>
 <section class="section"><div class="wrap"><div class="head-row"><h2>{{ home.events_heading }}</h2><a href="{{ '/events/' | relative_url }}">View full calendar &rarr;</a></div>
 <div class="hgrid">{% include upcoming-events.html limit=3 %}</div></div></section>
-<section class="section" style="padding-top:0"><div class="wrap"><div class="cta4">{% for c in home.cards %}{% include cta-card.html card=c %}{% endfor %}</div></div></section>
+<section class="section" style="padding-top:0"><div class="wrap"><div class="cta4">{% assign has_spirit = site.data.site.links.spirit | default: "" %}{% for c in home.cards %}{% if has_spirit == "" and c.url contains "#spirit" %}{% continue %}{% endif %}{% include cta-card.html card=c %}{% endfor %}</div></div></section>
 <section class="section"><div class="wrap diff"><div><h2>{{ home.difference.heading }}</h2><p>{{ home.difference.text }}</p></div>
 <div class="diff-items">{% for f in home.difference.items %}{% include feature-item.html item=f %}{% endfor %}</div></div></section>
 {% include social-feed.html %}
