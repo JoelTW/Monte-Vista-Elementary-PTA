@@ -36,9 +36,7 @@ sections:
       level: 2
       text: Spirit Wear
     - type: paragraph
-      text: 'Show your Bobcat pride! Order from our SpiritHero store, or visit us at Back to School Night and Dine Outs. (Order deadline: placeholder.)'
-    - type: placeholder_grid
-      text: Product photo
+      text: 'Show your Bobcat pride! Order from our SpiritHero store, or visit us at Back to School Night and Dine Outs.'
     - type: buttons
       layout: row
       items:
@@ -47,6 +45,7 @@ sections:
         style: blue
 - tint: ''
   anchor: sponsor
+  hidden: true
   columns:
   - kind: bare
     blocks:

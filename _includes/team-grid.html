@@ -1,0 +1,6 @@
+{% comment %} COMPONENT: the PTA board, from _data/team.yml. People without a name are left out. {% endcomment %}
+{% assign team = site.data.team %}<p>{{ team.intro }}</p>
+{% for g in team.groups %}
+<h2 class="month">{{ g.heading | escape }}</h2>
+<div class="team-grid">{% for member in g.members %}{% if member.open or member.name and member.name != "" %}{% include team-card.html member=member %}{% endif %}{% endfor %}</div>
+{% endfor %}

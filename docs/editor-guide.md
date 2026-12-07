@@ -21,7 +21,7 @@ You will see a menu on the left. Each item opens a form with the text for one pa
 |---|---|
 | Home page | The top banner, the President's message, the four action cards |
 | About page, Events page, Get Involved page, Give page, Yearbook page, Contact page | The words, buttons and pictures on that page |
-| Get to know your PTA | The board and chairs: names, roles, photos and short descriptions |
+| PTA Board page | The board members: names, roles, photos and short descriptions. A person without a name is not shown, and one without a photo gets an emoji circle. |
 
 **System settings** holds things that apply to the whole site: the PTA email and address, the Join / Donate / Spirit Wear and social links (**Site settings**), and the tags and pictures on events (**Event categories**). Most editors will never need these.
 
@@ -32,6 +32,7 @@ Each page (except Home) is a stack of **sections**, from top to bottom. A sectio
 - To add something, click **Add** under the column's content and pick what you want (for example **Paragraph** or **Buttons**).
 - To add a whole new section, use the add button under **Sections of the page**. You can also copy a section that is close to what you want and change it.
 - Drag blocks, columns and sections to put them in a new order, and use the bin icon to remove one.
+- To take a section off the website without deleting it, switch on **Hide this section from the website**.
 - The preview on the right shows roughly how it will look. Forms, the calendar and the team grid show a note in the preview, and appear properly on the real site.
 
 ## Changing some words

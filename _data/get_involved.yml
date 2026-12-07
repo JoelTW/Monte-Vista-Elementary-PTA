@@ -76,7 +76,7 @@ sections:
             text: Yearbook
             level: 2
           - type: paragraph
-            text: We are collecting photos from school events all year for the Monte Vits yearbook, and we need volunteers to help make it. Send photos or join the team on the Yearbook page.
+            text: We are collecting photos from school events all year for the Monte Vista yearbook, and we need volunteers to help make it. Send photos or join the team on the Yearbook page.
             space_above: false
           - type: buttons
             layout: row

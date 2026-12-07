@@ -15,13 +15,13 @@ A small static website built with Jekyll. There is no database and no server: ev
 | Home page words, action cards, President's message | `_data/home.yml` | Home page text |
 | Words, buttons and pictures on About, Events, Get Involved, Give, Yearbook, Contact (each page is a list of sections) | `_data/about.yml`, `events.yml`, `get_involved.yml`, `give.yml`, `yearbook.yml`, `contact.yml` | Pages |
 | The yearbook email | `_data/site.yml` (yearbook_email) | System settings > Site settings |
-| "Get to know your PTA" (board and chairs: names, photos, roles) | `_data/team.yml` | Get to know your PTA |
+| PTA Board page (names, photos, roles) | `_data/team.yml` | PTA Board page |
 | Email, address, Join / Donate / Spirit Wear / social links | `_data/site.yml` | Site settings |
 | Menu items | `_data/nav.yml` | (file only) |
 | Colours, fonts, spacing | `assets/css/styles.css` | (file only) |
 | Where forms send submissions | `_data/site.yml` > `forms` | Site settings (file only for now) |
 
-The `/components/` page on the running site shows every component with its live example and the line to copy.
+The `/components/` page shows every component with its live example and the line to copy. It is not published; run the site with `--unpublished` to see it.
 
 ## Components (in `_includes/`)
 `hero`, `president-card`, `team-card`, `upcoming-events`, `event-card`, `calendar-grid`, `cta-card`, `feature-item`, `volunteer-form`, `header`, `footer`. Each file starts with a comment saying what it does and which options it takes.

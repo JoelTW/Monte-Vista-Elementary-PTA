@@ -21,14 +21,10 @@ Tokens: [email] and [yearbook_email] inside note text are replaced with the addr
 {% when "placeholder_grid" %}<div class="grid3">{% for i in (1..3) %}<div class="ph">{{ include.b.text }}</div>{% endfor %}</div>
 {% when "role_cards" %}<div class="cta4">{% for r in include.b.items %}<div class="cta c-{{ r.color | default: 'sky' }}" style="cursor:default"><span class="ic" aria-hidden="true">{{ r.icon }}</span><h3>{{ r.title | escape }}</h3><p>{{ r.text | escape }}</p></div>{% endfor %}</div>
 {% when "form" %}{% case include.b.form %}{% when "volunteer" %}{% include volunteer-form.html %}{% when "contact" %}{% include contact-form.html %}{% when "newsletter" %}{% include newsletter-form.html %}{% endcase %}
-{% when "team" %}{% assign team = site.data.team %}<p>{{ team.intro }}</p>
-{% for g in team.groups %}
-<h3 class="month">{{ g.heading | escape }}</h3>
-<div class="team-grid">{% for member in g.members %}{% include team-card.html member=member %}{% endfor %}</div>
-{% endfor %}
+{% when "team" %}{% include team-grid.html %}
 {% when "contact_details" %}<h2>{{ include.b.heading }}</h2><p>Email: <a href="mailto:{{ sd.email }}">{{ sd.email }}</a><br>{{ sd.address }}</p>
 <p><a href="{{ sd.links.school }}">{{ include.b.school_text }}</a></p>
-<h3>{{ include.b.board_heading }}</h3><p>President: {{ sd.president }}<br>{{ include.b.board_text }}</p>
+<h3>{{ include.b.board_heading }}</h3><p>President: {{ sd.president }}{% if include.b.board_text and include.b.board_text != "" %}<br>{{ include.b.board_text }}{% endif %}</p>
 <p><a href="{{ sd.links.facebook }}">Facebook</a> &middot; <a href="{{ sd.links.instagram }}">Instagram</a></p>
 {% when "calendar" %}{% assign cal = sd.calendar %}{% include calendar-grid.html %}
 {% if cal.doc_url and cal.doc_url != "" %}<p>&#128196; <a href="{{ cal.doc_url }}" target="_blank" rel="noopener noreferrer">{{ cal.doc_label | default: 'Full year calendar (Google Doc)' }}</a> <span class="note">(opens in a new tab)</span></p>{% endif %}

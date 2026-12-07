@@ -15,9 +15,10 @@ sections:
       heading: Reach us
       school_text: Visit the Monte Vista Elementary school website
       board_heading: PTA board
-      board_text: 'Other officers: placeholder'
+      board_text: ''
 - tint: sky
   anchor: news
+  hidden: true
   columns:
   - kind: bare
     blocks:
@@ -25,11 +26,9 @@ sections:
       level: 2
       text: News & Photos
     - type: paragraph
-      text: Newsletter archive and photo gallery (placeholder). Sign up to get the newsletter in your inbox.
+      text: Sign up to get the newsletter in your inbox.
     - type: form
       form: newsletter
-    - type: placeholder_grid
-      text: Photo album
 - tint: ''
   anchor: ''
   wrapper: none
