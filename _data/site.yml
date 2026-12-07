@@ -22,6 +22,11 @@ forms:
   contact: ""
   newsletter: ""
   hidden_fields: {}    # extra hidden values some services need, for example an access key
+  # A Google Form can replace the volunteer or contact form: paste its address here (from the embed code).
+  volunteer_google: "https://docs.google.com/forms/d/e/1FAIpQLSeC6c-8BIxkclKnOX_mrHbjzh2cQVhPPZV2KUtSuBi9KgIZgQ/viewform"
+  volunteer_google_height: 1400   # make it taller if the form scrolls inside its box
+  contact_google: ""
+  contact_google_height: 1000
 calendar:
   ical_url: "https://calendar.google.com/calendar/ical/f41cad339f6a5b6ef6f65aeb88b8b1feb92a4866186549cae4272a072e2f55e6%40group.calendar.google.com/public/basic.ics"        # the public iCal address of the PTA's Google Calendar (see docs/events-and-calendar.md). Empty = sample events.
   months_ahead: 12

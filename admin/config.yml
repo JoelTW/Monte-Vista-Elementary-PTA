@@ -422,6 +422,10 @@ collections:
       - {name: volunteer, label: Different address for the volunteer form (optional), widget: string, required: false}
       - {name: contact, label: Different address for the contact form (optional), widget: string, required: false}
       - {name: newsletter, label: Different address for the newsletter form (optional), widget: string, required: false}
+      - {name: volunteer_google, label: Google Form for volunteers (replaces the volunteer form), widget: string, required: false}
+      - {name: volunteer_google_height, label: Height of the volunteer Google Form, widget: number, value_type: int, required: false}
+      - {name: contact_google, label: Google Form for contact messages (replaces the contact form), widget: string, required: false}
+      - {name: contact_google_height, label: Height of the contact Google Form, widget: number, value_type: int, required: false}
       required: false
     - {name: email, label: PTA email, widget: string, required: false}
     - {name: yearbook_email, label: Yearbook email, widget: string, required: false}
