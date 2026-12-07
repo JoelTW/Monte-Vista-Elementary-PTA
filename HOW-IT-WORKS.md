@@ -54,6 +54,8 @@ The site shows a QR code and a button for each page, with no scripts from Facebo
 ## Forms (volunteer, contact, newsletter)
 GitHub Pages has no server, so a form service receives the messages and emails them to the PTA. The site's forms send in the background, show a clear thank-you or error message, keep what the person typed if something fails, block double-sends, catch simple spam bots with a hidden field, and always show the PTA email as a fallback.
 
+**Google Forms instead.** To use a Google Form for the volunteer or contact form, paste its address into `forms > volunteer_google` or `contact_google` (Site settings > Forms in the editor). The page then shows the Google Form with a link to open it in a new tab. Questions and responses are managed in Google Forms. If it scrolls inside its box, raise the matching `_height` value. Clear the address to go back to the built-in form.
+
 **Connect a service (one time).** Formspree is the one the site is built and tested for; any service that accepts a normal form post and answers JSON should work.
 1. Create an account at formspree.io with a PTA-owned email (so it survives board changes), and create a form. Formspree gives you an address like `https://formspree.io/f/xxxxxxxx`.
 2. Paste it into `_data/site.yml` under `forms > endpoint` (or in the editor under Site settings > Forms), and put `Formspree` in `service_name`. One address serves all three forms; each message says which form it came from (the subject line and a `form_type` field).

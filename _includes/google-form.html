@@ -1,0 +1,5 @@
+{% comment %} COMPONENT: an embedded Google Form. Pass url, height and title. Settings: _data/site.yml > forms. {% endcomment %}
+{% assign form_url = include.url | split: "?" | first %}
+<iframe class="gform" src="{{ form_url | escape }}?embedded=true" title="{{ include.title | escape }}" height="{{ include.height | default: 1100 }}" loading="lazy">Loading&hellip;</iframe>
+<p><a href="{{ form_url | escape }}" target="_blank" rel="noopener noreferrer">Open the form in a new tab</a></p>
+<p class="form-note">This form is run by Google Forms. Please do not include students' full names or other private details.</p>

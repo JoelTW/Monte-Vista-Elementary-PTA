@@ -249,3 +249,4 @@ h3.month{margin:24px 0 10px;text-transform:uppercase;color:var(--blue);font-size
 .page-banner h1 .hl{background:linear-gradient(transparent 80%,var(--gold) 80% 92%,transparent 92%);padding:0 .08em}
 .page-banner p{margin:0;font-size:clamp(1rem,2vw,1.25rem);font-weight:600;color:var(--blue);max-width:46ch}
 @media(max-width:560px){.page-banner .banner-paws{display:none}.page-banner .banner-waves{width:30%;opacity:.55}.banner-in{align-items:flex-start}}
+.gform{display:block;width:100%;border:0}
