@@ -6,7 +6,7 @@
 <nav class="nav" id="nav" aria-label="Main"><ul>
 {% for item in site.data.nav %}
   {% if item.languages %}
-  <li class="has-dd"><button class="dd-btn" aria-expanded="false"><span aria-hidden="true">&#127760; </span>{{ item.label | escape }}</button><div class="dd">{% for l in item.languages %}<a lang="{{ l.code }}" hreflang="{{ l.code }}" href="https://translate.google.com/translate?sl=en&amp;tl={{ l.code }}&amp;u={{ page.url | absolute_url | cgi_escape }}">{{ l.label | escape }}</a>{% endfor %}</div></li>
+  <li class="has-dd"><button class="dd-btn" aria-expanded="false"><span aria-hidden="true">&#127760; </span>{{ item.label | escape }}</button><div class="dd">{% for l in item.languages %}<a lang="{{ l.code }}" hreflang="{{ l.code }}" translate="no" class="notranslate" data-lang="{{ l.code }}" data-page="{{ page.url | absolute_url }}" href="{% if l.code == 'en' %}{{ page.url | absolute_url }}{% else %}https://translate.google.com/translate?sl=en&amp;tl={{ l.code }}&amp;u={{ page.url | absolute_url | cgi_escape }}{% endif %}">{{ l.label | escape }}</a>{% endfor %}</div></li>
   {% elsif item.children %}
   <li class="has-dd"><button class="dd-btn" aria-expanded="false">{{ item.label | escape }}</button><div class="dd">{% for c in item.children %}{% if has_spirit == "" and c.url contains "#spirit" %}{% continue %}{% endif %}<a href="{{ c.url | relative_url }}">{{ c.label | escape }}</a>{% endfor %}</div></li>
   {% else %}
