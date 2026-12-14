@@ -24,7 +24,7 @@ Tokens: [email] and [yearbook_email] inside note text are replaced with the addr
 {% when "team" %}{% include team-grid.html %}
 {% when "contact_details" %}<h2>{{ include.b.heading }}</h2><p>Email: <a href="mailto:{{ sd.email }}">{{ sd.email }}</a><br>{{ sd.address }}</p>
 <p><a href="{{ sd.links.school }}">{{ include.b.school_text }}</a></p>
-<h3>{{ include.b.board_heading }}</h3><p>President: {{ sd.president }}{% if include.b.board_text and include.b.board_text != "" %}<br>{{ include.b.board_text }}{% endif %}</p>
+{% if include.b.board_heading and include.b.board_heading != "" %}<h3>{{ include.b.board_heading }}</h3><p>President: {{ sd.president }}{% if include.b.board_text and include.b.board_text != "" %}<br>{{ include.b.board_text }}{% endif %}</p>{% endif %}
 <p><a href="{{ sd.links.facebook }}">Facebook</a> &middot; <a href="{{ sd.links.instagram }}">Instagram</a></p>
 {% when "calendar" %}{% assign cal = sd.calendar %}{% include calendar-grid.html %}
 {% if cal.doc_url and cal.doc_url != "" %}<p>&#128196; <a href="{{ cal.doc_url }}" target="_blank" rel="noopener noreferrer">{{ cal.doc_label | default: 'Full year calendar (Google Doc)' }}</a> <span class="note">(opens in a new tab)</span></p>{% endif %}

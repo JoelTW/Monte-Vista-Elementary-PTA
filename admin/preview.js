@@ -87,7 +87,7 @@ const renderBlock = (b, getAsset) => {
         h('span', { className: 'ic' }, r.icon), h('h3', {}, r.title), h('p', {}, r.text))));
     case 'form': return NOTE('[The ' + b.form + ' form appears here]');
     case 'contact_details': return h('div', {}, h('h2', {}, b.heading), h('p', {}, 'Email, address and links appear here'),
-      h('h3', {}, b.board_heading), h('p', {}, b.board_text));
+      b.board_heading ? h('h3', {}, b.board_heading) : null, b.board_heading ? h('p', {}, b.board_text) : null);
     default: return NOTE(LINK_NOTE[b.type] || '');
   }
 };

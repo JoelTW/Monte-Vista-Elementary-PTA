@@ -321,7 +321,7 @@ collections:
             fields:
             - {name: heading, label: Heading, widget: string, required: false}
             - {name: school_text, label: School website link text, widget: string, required: false}
-            - {name: board_heading, label: Board heading, widget: string, required: false}
+            - {name: board_heading, label: Board heading, hint: 'Leave blank to hide the board section', widget: string, required: false}
             - {name: board_text, label: Board names, widget: text, required: false}
             required: false
           - name: calendar

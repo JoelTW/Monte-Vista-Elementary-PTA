@@ -14,7 +14,7 @@ sections:
     - type: contact_details
       heading: Reach us
       school_text: Visit the Monte Vista Elementary school website
-      board_heading: PTA board
+      board_heading: ''
       board_text: ''
 - tint: sky
   anchor: news
