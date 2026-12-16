@@ -26,4 +26,6 @@
 <script src="{{ '/assets/js/event-dialog.js' | relative_url }}"></script>
 <script src="{{ '/assets/js/calendar.js' | relative_url }}"></script>
 <script src="{{ '/assets/js/forms.js' | relative_url }}"></script>
+{% assign entry = page.url | remove: '/' | replace: '-', '_' %}{% if entry == "" %}{% assign entry = "home" %}{% endif %}
+{% if site.data[entry] %}<script src="{{ '/assets/js/edit-link.js' | relative_url }}" data-editor="{{ '/admin/' | relative_url }}#/collections/pages/entries/{{ entry }}"></script>{% endif %}
 </body></html>
