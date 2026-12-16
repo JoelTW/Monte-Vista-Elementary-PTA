@@ -1,12 +1,12 @@
 {% comment %}
-COMPONENT: President's message card. A short preview shows on the page; "Read more" opens the full
+COMPONENT: Bobcat Spotlight (featured announcement) card. A short preview shows on the page; "Read more" opens the full
 message (and photo) in a pop-up. Everything comes from _data/home.yml > president.
 Preview length: preview_words. Put [[photo]] on its own line in the message to place the photo there. The pop-up is a native <dialog> (Esc closes it; keyboard focus stays inside).
 {% endcomment %}
 {% assign pres = site.data.home.president %}
 {% assign has_photo = false %}{% if pres.photo and pres.photo != "" %}{% assign has_photo = true %}{% endif %}
 <section class="pres" id="about">
-<div class="avatar" role="img" aria-label="{{ pres.photo_alt | default: 'Photo of the PTA President' | escape }}"{% if has_photo %} style="background:url('{{ pres.photo | relative_url }}') center 35%/cover"{% endif %}>{% unless has_photo %}{{ pres.avatar }}{% endunless %}</div>
+<div class="avatar" {% if has_photo %}role="img" aria-label="{{ pres.photo_alt | default: pres.heading | escape }}"{% else %}aria-hidden="true"{% endif %}{% if has_photo %} style="background:url('{{ pres.photo | relative_url }}') center 35%/cover"{% endif %}>{% unless has_photo %}{{ pres.avatar }}{% endunless %}</div>
 <div><h2>{{ pres.heading }}</h2>
 <p>{{ pres.message | remove: '[[photo]]' | markdownify | replace: '</p>', ' </p>' | replace: '</li>', ' </li>' | strip_html | strip_newlines | truncatewords: pres.preview_words | default: 45 }}</p>
 <p><button class="btn btn-blue btn-sm" type="button" data-dialog-open="president-dialog">Read the full message</button></p></div>

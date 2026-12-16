@@ -25,7 +25,7 @@ collections:
       - {name: photo_alt, label: Photo description (for screen readers), widget: string, required: false}
       required: false
     - name: president
-      label: President's message
+      label: Bobcat Spotlight (featured announcement)
       widget: object
       fields:
       - {name: heading, label: Heading, widget: string, required: false}

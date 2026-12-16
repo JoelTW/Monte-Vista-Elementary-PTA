@@ -6,7 +6,7 @@ groups:
   - heading: ""
     members:
       - role: President
-        name: Jennifer Neville
+        name: Gina Averett
         icon: "🌟"
         photo: ""
         blurb: "Leads the board and PTA meetings, and is the PTA's voice with the school."
@@ -27,10 +27,17 @@ groups:
         ask_me_about: ""
         email: ""
       - role: VP of Fundraising
-        name: Gina Averett
+        name: Jennifer Neville
         icon: "🛍️"
         photo: ""
         blurb: "Plans fundraisers like Dine Out Nights and the Jog-A-Thon."
+        ask_me_about: ""
+        email: ""
+      - role: VP of Membership
+        name: Stephen Meyer
+        icon: "🤝"
+        photo: ""
+        blurb: "Welcomes new families, leads membership drives, and encourages parents, teachers, and community members to join and support the PTA."
         ask_me_about: ""
         email: ""
       - role: Programs
